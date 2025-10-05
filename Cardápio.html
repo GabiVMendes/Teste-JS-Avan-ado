@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyoto Sushi - Cardápio</title>
+    <link href="./CSS/Cardapio.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="Cabeçalho">
+    <div class="container-fluid">
+      
+      <a class="navbar" href="PagPrinc.html"><h1>Kyoto Sushi</h1></a>
+      
+      <div class="nav-itens">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+           <a href="PGPrincipal.html">Página Principal</a>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+         <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+         <button class="btn btn-outline-success" type="submit">Procurar</button>
+        </form>
+
+      </div>
+
+    </div>
+
+  </nav>
+
+  <br>
+
+  <div class="Elemento-Principal">
+      <p>Bem-Vindo à nossa página! Kyoto Sushi é uma rede de restaurante oriental com os melhores pratos que você já experimeutou, e se ainda não pediu alguns dos nossos pratos, visite o nosso menu e peça um! Temos certeza que vai adorar! </p>
+  </div>
+
+  <h1>Nosso Cardápio</h1>
+  
+  <div class="Produtos" id="Produtos">
+
+    <h2 id="carregando" class="cartão"></h2>
+    
+    <div id="cardapio"></div>
+   </div>
+  <script type="module" src="Main.js"></script>
+</body>
+</html>
+

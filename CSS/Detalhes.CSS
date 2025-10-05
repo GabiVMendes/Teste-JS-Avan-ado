@@ -1,0 +1,105 @@
+body {
+  background-image: url(Imagens/Plano\ de\ Fundo\ 1.jpg);
+  background-size: cover;       /* Faz a imagem cobrir todo o fundo */
+  background-position: center;  /* Centraliza a imagem */
+  background-repeat: no-repeat; /* Evita que a imagem se repita */
+  align-items: center;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.navbar{
+    width: 600px;
+    color: rgb(255, 239, 220);
+    font-family: "Barlow Condensed", sans-serif;
+    text-shadow: 4px 4px 4px rgb(168, 62, 62);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-around;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+
+.navbar ::first-letter{
+    color: rgb(250, 127, 40);
+}
+
+.Cabeçalho{
+    background-color: rgb(3, 27, 0);
+    size: 20px;
+    display: flex;
+    justify-content: left;
+}
+
+.nav-itens{
+    color:antiquewhite;
+}
+
+.Elemento-Principal{
+    background-color: rgb(3, 27, 0);
+    border-radius: 30px;
+    padding: 10px;
+    align-items: center;
+    margin: 10px;
+    display: flex;
+    color: antiquewhite;
+}
+
+
+/*Cards*/
+
+p{
+    color: rgb(255, 239, 220);
+}
+
+p::first-letter{
+    color: rgb(111, 214, 8);
+}
+
+h2{
+    color: rgb(111, 214, 8);
+}
+
+img{
+    width: 50px;
+}
+
+
+.cartão{
+    background-color:  rgb(60, 109, 53);
+    font-family: 'Courier New', Courier, monospace;
+    width: 450px;
+    border-radius: 30px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-Items: center;
+}
+
+button:hover{
+    cursor: pointer;
+    background-color: darkgrey;
+    color: rgb(32, 95, 32);
+}
+
+.cartão:active{
+    transform: scale(0.98);
+}
+
+.botão{
+    background-color: chartreuse;
+    color: rgb(250, 127, 40);
+    border-radius: 5px;
+    border-color: rgb(250, 127, 40);
+}
+
+
+img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    box-shadow: 3px 3px 3px orangered;
+}
+
